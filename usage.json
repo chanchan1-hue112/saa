@@ -1,10 +1,12 @@
 {
-  "updated_at": "2026-12-22T07:47:33+08:00",
+  "updated_at": "2026-12-22T19:47:41+08:00",
   "source_ok": true,
   "subscribed": false,
   "plan": "免费版",
-  "used_percent": 43.0,
-  "remaining_percent": 57.0,
+  "used_percent": 64.0,
+  "remaining_percent": 36.0,
   "reset_at": "2026-12-27T17:38:00+08:00",
-  "reset_text": "12月27日 17:38"
+  "reset_text": "12月27日 17:38",
+  "extra_used_percent": 3.0,
+  "extra_left_text": "26B"
 }
